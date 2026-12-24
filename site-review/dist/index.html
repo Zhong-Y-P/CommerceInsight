@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CommerceInsight · 运营工作台</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="shell top-inner">
+      <a class="brand" href="#overview"><span class="mark" aria-hidden="true">▥</span>
+        <span>Commerce<span class="blue">Insight</span><small>电商运营工作台</small></span>
+      </a>
+      <nav aria-label="工作台">
+        <a id="nav-overview" href="#overview">运营总览</a>
+        <a id="nav-products" href="#products">商品与品牌</a>
+      </nav>
+      <span class="scope">离线演示</span>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="heading">
+      <div><h1 id="title"></h1><p id="caption"></p></div>
+      <div class="filters" id="periods" aria-label="日期范围"></div>
+    </section>
+    <div id="content"></div>
+    <footer>行为数据覆盖 2023.02.03 – 2023.03.03 · 匿名编号为展示用名称</footer>
+  </main>
+  <template id="card"><section class="card"></section></template>
+</body>
+</html>

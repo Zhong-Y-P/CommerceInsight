@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.env.*
+API key.txt
+secrets.toml
+data_visual/data/
+data_visual/models/
+*.parquet
+*.mp4

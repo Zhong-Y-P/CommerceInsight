@@ -1,0 +1,6 @@
+mode: sample
+sample_users: 1000
+seed: 42
+memory_limit: 1GB
+threads: 2
+timezone_policy: preserve_naive_source_time

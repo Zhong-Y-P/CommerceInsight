@@ -1,0 +1,40 @@
+# 特征字典
+
+- `click_1d`：过去1个自然日click次数
+- `like_1d`：过去1个自然日like次数
+- `cart_1d`：过去1个自然日cart次数
+- `order_1d`：过去1个自然日order次数
+- `click_3d`：过去3个自然日click次数
+- `like_3d`：过去3个自然日like次数
+- `cart_3d`：过去3个自然日cart次数
+- `order_3d`：过去3个自然日order次数
+- `click_7d`：过去7个自然日click次数
+- `like_7d`：过去7个自然日like次数
+- `cart_7d`：过去7个自然日cart次数
+- `order_7d`：过去7个自然日order次数
+- `records_7d`：历史7天记录数
+- `active_days_7d`：历史7天活跃天数
+- `actions_daily_mean`：四类行为次数总和除以7
+- `night_share`：0至5时记录占比
+- `morning_share`：6至11时记录占比
+- `afternoon_share`：12至17时记录占比
+- `hours_since_active`：距历史窗口内最近active的小时数；未发生为空
+- `hours_since_click`：距历史窗口内最近click的小时数；未发生为空
+- `hours_since_like`：距历史窗口内最近like的小时数；未发生为空
+- `hours_since_cart`：距历史窗口内最近cart的小时数；未发生为空
+- `hours_since_order`：距历史窗口内最近order的小时数；未发生为空
+- `goods_7d`：去重交互商品数
+- `categories_7d`：去重已知无冲突品类数
+- `brands_7d`：去重已知无冲突品牌数
+- `bought_goods_7d`：去重购买商品数
+- `carted_goods_7d`：去重加购商品数
+- `category_concentration`：已知无冲突品类中最多记录品类的记录占比；无已知品类为空
+- `like_click_ratio`：(like_7d)/(click_7d)；零分母为空，行为比不是转化概率
+- `cart_click_ratio`：(cart_7d)/(click_7d)；零分母为空，行为比不是转化概率
+- `order_click_ratio`：(order_7d)/(click_7d)；零分母为空，行为比不是转化概率
+- `order_cart_ratio`：(order_7d)/(cart_7d)；零分母为空，行为比不是转化概率
+- `recent_1d_share`：(click_1d+like_1d+cart_1d+order_1d)/(click_7d+like_7d+cart_7d+order_7d)；零分母为空，行为比不是转化概率
+- `recent_3d_share`：(click_3d+like_3d+cart_3d+order_3d)/(click_7d+like_7d+cart_7d+order_7d)；零分母为空，行为比不是转化概率
+- `repeat_interaction_share`：(records_7d-goods_7d)/(records_7d)；零分母为空，行为比不是转化概率
+
+所有统计只使用历史7天，未发生行为的recency为空。ID、预测日期、标签不是模型输入。缺失填补和标准化尚未拟合，必须仅使用训练集。
